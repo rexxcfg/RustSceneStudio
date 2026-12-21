@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1000 1000">
+  <defs><clipPath id="bounds"><rect width="1000" height="1000" rx="202"/></clipPath></defs>
+  <rect width="1000" height="1000" rx="202" fill="#110c08"/><g clip-path="url(#bounds)" fill="none" stroke="#721e0e" stroke-width="8">
+   <path d="M512 -8 C511 156 548 185 573 257 S634 369 731 372 S942 444 1033 455"/>
+   <path d="M571 -8 C539 106 648 148 651 238 S859 369 1025 391"/>
+   <path d="M658 -10 C604 88 729 109 738 198 S888 356 1030 316"/>
+   <path d="M752 -10 C752 52 817 72 768 111 S788 179 852 248 S990 290 1025 198"/>
+   <path d="M831 -13 C822 57 893 67 844 96 S805 156 865 207 S1009 192 1019 110"/>
+   <path d="M908 4 Q882 36 933 70 C876 78 824 153 913 137 S965 179 1008 63"/>
+   </g><g transform="translate(0 0)">
+   <path fill="#ff391b" fill-rule="evenodd" d="M164 610V236H305C393 236 440 280 440 353C440 407 415 443 377 458L459 610H359L294 474H252V610ZM252 300V410H299Q351 410 351 354Q351 300 299 300Z"/>
+   <path fill="#ff391b" d="M546 236H833V304H634V385H804V452H634V541H836V610H546Z"/>
+   <path fill="#fff7ef" d="M491 236H509V640H871V657H129V640H491Z"/>
+   </g><g fill="none" stroke="#fff7ef" stroke-width="12">
+   <path d="M209 767C209 734 165 734 165 762C165 790 210 779 210 808C210 840 161 838 161 807"/>
+   <path d="M292 746H350 M321 746V831 M433 740V806C433 836 477 836 477 806V740 M570 746H587Q616 746 616 776V799Q616 825 587 825H570Z M707 740V831"/>
+   <rect x="796" y="745" rx="24" width="47" height="81"/>
+   </g></svg>
