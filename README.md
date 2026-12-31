@@ -28,6 +28,22 @@
 
 [Задачи и выполненные изменения](BACKLOG.md) · Подробная инструкция находится в `README-RU.txt` в папке приложения.
 
+## Shipping Container
+
+1. Загрузите постройку со скином Shipping Container. Откройте **Цвет контейнера**. Если игровая маска подходит, программа распознает её автоматически. Для своей маски укажите локальный файл TGA или PNG в поле **Файл маски**.
+2. Задайте цвет. Внешняя маска читается как sRGB. Белые участки умножают альбедо на цвет, чёрные оставляют его без изменений. Белый цвет сохраняет исходный вид. Фанера скина обрабатывается отдельно.
+3. В GLB окраска запечена. Для редактируемых нод включите **Собрать .blend** или запустите экспортированный **import_scene.py** в Blender. Маска идёт в Factor ноды Color / Multiply, исходное альбедо в A, цвет в B.
+
+**Как сохранить собственную группу Rust**
+
+Сохраните проект Blender. Выберите объект и активный материал с группой Rust. В Scripting откройте [ExportRustMaterial.py](ExportRustMaterial.py) из папки приложения и нажмите Run Script. Рядом с проектом появится Rust.blend или файл с числовым суффиксом. Скрипт сохраняет группу, её зависимости и настройки входов выбранного экземпляра.
+
+В **Цвет контейнера → Шаблон Rust** укажите этот файл и включите **Собрать .blend**. Для ручного запуска import_scene.py положите шаблон рядом с ним под именем Rust.blend. Нужна совместимая группа с входом Albedo Map и выходом Metal. Без шаблона или совместимой группы в открытом проекте используется Principled BSDF.
+
+Текстуры и пользовательский шейдер в комплект не входят. Маска и путь к шаблону выбираются локально. Открывайте только доверенные файлы Blender.
+
 ## English
 
 Install the latest Windows x64 release and click **EN** in the top bar. In **Browser**, choose a folder containing .dem, .demo or .json files. Double-click a row to open it. Use **F2** for a display name, click the flag to color a row, and click a tag above the search box to toggle it. Enter new tags separated by commas and click **Save tags**. The app stores this metadata in your Windows profile and leaves the original files unchanged.
+
+In **Container Color**, choose your local TGA or PNG mask. The GLB contains the baked tint. For editable Multiply nodes enable **Create .blend**. To reuse a compatible Rust group, select its material in a saved Blender project and run **ExportRustMaterial.py** from Scripting. Select the resulting Rust.blend in **Rust template**.
